@@ -15,3 +15,24 @@ jobs:
     steps:
       - name: second job step
         run: echo "Running job02"
+
+  job03:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print context objects
+        env:
+          REPO_NAME: ${{ github.repository }}
+          BRANCH_REF: ${{ github.ref_name }}
+          TRIGGERED_BY: ${{ github.actor }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
+          RUNNER_OS: ${{ runner.os }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          echo "Repository: $REPO_NAME"
+          echo "Branch: $BRANCH_REF"
+          echo "Actor: $TRIGGERED_BY"
+          echo "Event: $EVENT_NAME"
+          echo "Run ID: $RUN_ID"
+          echo "Runner OS: $RUNNER_OS"
+          echo "Job status: $JOB_STATUS"
