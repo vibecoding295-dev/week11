@@ -9,3 +9,9 @@ jobs:
     steps:
       - name: welcome step
         run: echo "Welcome to the very first wf"
+
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second job step
+        run: echo "Welocom to my job02"
