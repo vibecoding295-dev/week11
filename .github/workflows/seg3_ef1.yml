@@ -14,4 +14,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: second job step
-        run: echo "Welocom to my job02"
+        run: echo "Running job02"
