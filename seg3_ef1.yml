@@ -1,0 +1,11 @@
+name: srg_wf_w13
+
+on:
+  workflow_dispatch:
+
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+    steps:
+      - name: welcome step
+        run: echo "Welcome to the very first wf"
